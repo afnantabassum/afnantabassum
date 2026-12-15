@@ -1,16 +1,65 @@
-## Hi there 👋
 
-<!--
-**afnantabassum/afnantabassum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Afnan Tabassum
 
-Here are some ideas to get you started:
+**Information and Communication Engineering Student**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Daffodil International University, Bangladesh
+
+---
+
+## About Me
+
+An engineering student exploring software development, backend systems, database management, machine learning, and cybersecurity. Currently learning Flutter and Firebase while working on academic projects and developing practical technical skills.
+
+## Technologies & Tools I'm Exploring
+
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-24292F?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-24292F?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-24292F?style=flat-square&logo=firebase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
+
+## Academic Projects
+
+### TeachTurn
+
+**An Intelligent Peer-to-Peer Skill Exchange Platform for University Students**
+
+A mobile application designed to facilitate collaborative learning and skill exchange among university students through a credit-based system.
+
+- Project Type: Final Year Capstone Project
+- Technologies: Flutter, Firebase
+- Role: Backend Development
+- Status: Under Development
+
+### [Soil Quality Detection and Crop Recommendation System](https://github.com/annonyachakraborty/soil-quality-crop-recommendation)
+
+A machine learning-based academic group project that analyzes soil and environmental parameters to recommend suitable crops.
+
+- Project Type: Academic Group Project
+- Technologies: Python, Random Forest, Scikit-learn, Streamlit
+- Updated Model Test Accuracy: 99.55%
+
+### Student Management System
+
+A database-driven application designed to manage and organize student records through CRUD operations.
+
+- Project Type: Academic Project
+- Technology: MySQL
+- Features: Create, Read, Update, and Delete student records
+
+## Areas of Interest
+
+- Software Development
+- Backend Development
+- Mobile Application Development
+- Database Management
+- Machine Learning
+- Cybersecurity
+
+---
+
+*Committed to continuous learning and practical problem-solving.*

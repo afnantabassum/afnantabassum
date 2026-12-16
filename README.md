@@ -23,6 +23,7 @@ An engineering student exploring software development, backend systems, database
 ![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
 
 
+
 ## Academic Projects
 
 ### [TeachTurn](https://github.com/afnantabassum/teachturn-portfolio)
@@ -45,13 +46,15 @@ A machine learning-based academic group project that analyzes soil and environme
 - Technologies: Python, Random Forest, Scikit-learn, Streamlit
 - Updated Model Test Accuracy: 99.55%
 
-### Student Management System
+### [E-Commerce Database Management System](https://github.com/afnantabassum/ecommerce-database-management-system)
 
-A database-driven application designed to manage and organize student records through CRUD operations.
+A relational database study project exploring customer management, product management, shopping carts, orders, and payment records.
 
-- Project Type: Academic Project
-- Technologies: MySQL, SQL
-- Features: Create, Read, Update, and Delete student records
+- Project Type: Academic Database Study
+- Technologies: MySQL, SQL, MariaDB, phpMyAdmin
+- Database: 9 relational tables
+- Focus: Database Design and CRUD Operations
+- Status: Source Code Available
 
 ## Areas of Interest
 

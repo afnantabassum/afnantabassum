@@ -1,70 +1,111 @@
-
 # Afnan Tabassum
 
-**Information and Communication Engineering Student**
-
+**Final-Year Information and Communication Engineering Student**  
 Daffodil International University, Bangladesh
+
+Open to IT Internship Opportunities
+
+[LinkedIn](https://www.linkedin.com/in/afnan-tabassum-a6688937a/) • [GitHub](https://github.com/afnantabassum)
 
 ---
 
 ## About Me
 
-An engineering student exploring software development, backend systems, database management, machine learning, and cybersecurity. Currently learning Flutter and Firebase while working on academic projects and developing practical technical skills.
+I am a final-year engineering student interested in software development, database management and data analytics.
 
-## Technologies & Tools I'm Exploring
+Currently, I am working on TeachTurn, a Flutter and Firebase-based mobile application that enables university students to exchange skills through a credit-based learning system.
 
-![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-24292F?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-24292F?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-24292F?style=flat-square&logo=firebase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
+I am also involved in academic research exploring AI-assisted education and interdisciplinary engineering applications.
 
+## Technical Skills
 
+| Category | Technologies |
+|---|---|
+| Programming | Python (Basic), Dart, SQL |
+| Mobile Development | Flutter |
+| Backend | Firebase Authentication |
+| Databases | MySQL, Cloud Firestore |
+| Version Control | Git, GitHub |
+| Development Tools | VS Code, Android Studio |
+| Data & Productivity | Excel, Google Sheets |
 
-## Academic Projects
+## Featured Projects
 
-### [TeachTurn](https://github.com/afnantabassum/teachturn-portfolio)
+### 01. TeachTurn
 
-**An Intelligent Peer-to-Peer Skill Exchange Platform for University Students**
+**Peer-to-Peer Skill Exchange Mobile Application**
 
-A mobile application designed to facilitate collaborative learning and peer-to-peer skill exchange among university students through a credit-based system.
+A final-year capstone project designed to help university students teach and learn skills through a credit-based exchange system.
 
-- Project Type: Final Year Capstone Project
-- Technologies: Flutter, Dart, Firebase, Cloud Firestore
-- Role: Frontend and Backend Development
-- Responsibilities: Application Development, Backend Integration, Database Design, Security and Testing
-- Status: Under Active Development
+- User authentication and profile management
+- Intelligent skill matching
+- Skill exchange requests
+- Session scheduling
+- Credit-based wallet
+- Ratings and reviews
 
-### [Soil Quality Detection and Crop Recommendation System](https://github.com/annonyachakraborty/soil-quality-crop-recommendation)
+**Technologies:** Flutter, Dart, Firebase, Cloud Firestore
 
-A machine learning-based academic group project that analyzes soil and environmental parameters to recommend suitable crops.
+**Status:** Under Active Development
 
-- Project Type: Academic Group Project
-- Technologies: Python, Random Forest, Scikit-learn, Streamlit
-- Updated Model Test Accuracy: 99.55%
-
-### [E-Commerce Database Management System](https://github.com/afnantabassum/ecommerce-database-management-system)
-
-A relational database study project exploring customer management, product management, shopping carts, orders, and payment records.
-
-- Project Type: Academic Database Study
-- Technologies: MySQL, SQL, MariaDB, phpMyAdmin
-- Database: 9 relational tables
-- Focus: Database Design and CRUD Operations
-- Status: Source Code Available
-
-## Areas of Interest
-
-- Software Development
-- Backend Development
-- Mobile Application Development
-- Database Management
-- Machine Learning
-- Cybersecurity
+[View Project](https://github.com/afnantabassum/teachturn-portfolio)
 
 ---
 
-*Committed to continuous learning and practical problem-solving.*
+### 02. Soil Quality & Crop Recommendation System
+
+A collaborative machine learning project that recommends suitable crops based on soil and environmental conditions.
+
+- 2,200 dataset samples
+- 7 input features
+- 22 crop categories
+- Random Forest Classifier
+- Interactive Streamlit dashboard
+- Reported test accuracy of 99.55%
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit
+
+[View Project](https://github.com/afnantabassum/soil-quality-crop-recommendation) | [Original Team Repository](https://github.com/annonyachakraborty/soil-quality-crop-recommendation)
+
+---
+
+### 03. E-Commerce Database Management System
+
+A relational database project covering customer information, product management, shopping carts, orders and payments.
+
+- Nine interconnected relational tables
+- Primary and foreign key constraints
+- SQL CRUD operations
+- Entity relationship diagram
+
+**Technologies:** MySQL, SQL, MariaDB, phpMyAdmin
+
+[View Project](https://github.com/afnantabassum/ecommerce-database-management-system)
+
+## Research Interests
+
+- Artificial Intelligence in Education
+- Machine Learning Applications
+- Engineering Education
+- Biomedical Signal Analysis
+
+## Currently Learning
+
+- Flutter and Firebase
+- Advanced SQL
+- Data Analytics
+- Software Testing
+
+## Education
+
+**B.Sc. in Information and Communication Engineering**  
+Daffodil International University  
+Expected Graduation: January 2027
+
+---
+
+## Let's Connect
+
+I am open to internship opportunities, collaborative projects and research opportunities.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/afnan-tabassum-a6688937a/)

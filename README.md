@@ -22,18 +22,20 @@ An engineering student exploring software development, backend systems, database
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
 
+
 ## Academic Projects
 
-### TeachTurn
+### [TeachTurn](https://github.com/afnantabassum/teachturn-portfolio)
 
 **An Intelligent Peer-to-Peer Skill Exchange Platform for University Students**
 
-A mobile application designed to facilitate collaborative learning and skill exchange among university students through a credit-based system.
+A mobile application designed to facilitate collaborative learning and peer-to-peer skill exchange among university students through a credit-based system.
 
 - Project Type: Final Year Capstone Project
-- Technologies: Flutter, Firebase
-- Role: Backend Development
-- Status: Under Development
+- Technologies: Flutter, Dart, Firebase, Cloud Firestore
+- Role: Frontend and Backend Development
+- Responsibilities: Application Development, Backend Integration, Database Design, Security and Testing
+- Status: Under Active Development
 
 ### [Soil Quality Detection and Crop Recommendation System](https://github.com/annonyachakraborty/soil-quality-crop-recommendation)
 
@@ -48,7 +50,7 @@ A machine learning-based academic group project that analyzes soil and environme
 A database-driven application designed to manage and organize student records through CRUD operations.
 
 - Project Type: Academic Project
-- Technology: MySQL
+- Technologies: MySQL, SQL
 - Features: Create, Read, Update, and Delete student records
 
 ## Areas of Interest

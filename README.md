@@ -11,9 +11,9 @@ Open to IT Internship Opportunities
 
 ## About Me
 
-I am a final-year engineering student interested in software development, database management and data analytics.
+I’m looking for an IT internship in mobile development, databases or data analysis.
 
-Currently, I am working on TeachTurn, a Flutter and Firebase-based mobile application that enables university students to exchange skills through a credit-based learning system.
+My capstone team is building TeachTurn with Flutter and Firebase. Students earn credits by teaching and spend them on lessons with peers. My work includes integrating Firebase Authentication and designing the Cloud Firestore schema.
 
 I am also involved in academic research exploring AI-assisted education and interdisciplinary engineering applications.
 
@@ -24,18 +24,17 @@ I am also involved in academic research exploring AI-assisted education and inte
 | Programming | Python (Basic), Dart, SQL |
 | Mobile Development | Flutter |
 | Backend | Firebase Authentication |
-| Databases | MySQL, Cloud Firestore |
+| Databases | MySQL, MariaDB, Cloud Firestore |
+| Data Analysis & Machine Learning | Pandas, scikit-learn, Streamlit |
 | Version Control | Git, GitHub |
 | Development Tools | VS Code, Android Studio |
 | Data & Productivity | Excel, Google Sheets |
 
 ## Featured Projects
 
-### 01. TeachTurn
+### 01. TeachTurn | Peer-to-Peer Skill Exchange
 
-**Peer-to-Peer Skill Exchange Mobile Application**
-
-A final-year capstone project designed to help university students teach and learn skills through a credit-based exchange system.
+The planned student workflow includes the following features.
 
 - User authentication and profile management
 - Intelligent skill matching
@@ -52,16 +51,16 @@ A final-year capstone project designed to help university students teach and lea
 
 ---
 
-### 02. Soil Quality & Crop Recommendation System
+### 02. Soil & Crop Analytics | Crop Recommendation System
 
-A collaborative machine learning project that recommends suitable crops based on soil and environmental conditions.
+Our team trained a model to recommend crops using soil and environmental measurements. The Streamlit dashboard flags uncertain predictions and uses pH for a basic soil assessment.
 
 - 2,200 dataset samples
 - 7 input features
 - 22 crop categories
 - Random Forest Classifier
 - Interactive Streamlit dashboard
-- Reported test accuracy of 99.55%
+- Reported test accuracy of 99.55% on the project dataset. Field performance remains unverified.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit
 
@@ -71,9 +70,8 @@ A collaborative machine learning project that recommends suitable crops based on
 
 ### 03. E-Commerce Database Management System
 
-A relational database project covering customer information, product management, shopping carts, orders and payments.
+I traced a purchase from a shopping cart to an order and its payment in a nine-table database. This academic study uses an existing group project with permission.
 
-- Nine interconnected relational tables
 - Primary and foreign key constraints
 - SQL CRUD operations
 - Entity relationship diagram
@@ -81,6 +79,24 @@ A relational database project covering customer information, product management,
 **Technologies:** MySQL, SQL, MariaDB, phpMyAdmin
 
 [View Project](https://github.com/afnantabassum/ecommerce-database-management-system)
+
+---
+
+### 04. Smart Grass Cutter | ESP8266 Wi-Fi Control
+
+Our five-person team built a four-wheel prototype for an embedded systems course. The project poster describes how an operator could steer and control the cutting motor over Wi-Fi. The case study includes our original photo and a reconstructed control diagram. The firmware and test records are unavailable.
+
+[View Case Study](https://github.com/afnantabassum/smart-grass-cutter-esp8266)
+
+---
+
+### 05. Student Management Database System
+
+I designed the student table, inserted records, created the ER diagram, and helped test and document our team’s database. A SQL report across nine courses shows why missing attendance differs from zero attendance. Only three courses have attendance records.
+
+**Technologies:** SQL, MariaDB, phpMyAdmin
+
+The repository is private because the source data includes personal contact details.
 
 ## Research Interests
 
@@ -98,9 +114,9 @@ A relational database project covering customer information, product management,
 
 ## Education
 
-**B.Sc. in Information and Communication Engineering**  
+**Information and Communication Engineering**  
 Daffodil International University  
-Expected Graduation: January 2027
+Expected Graduation: December 2026
 
 ---
 
